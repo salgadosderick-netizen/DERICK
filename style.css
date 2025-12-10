@@ -1,0 +1,53 @@
+*{
+     box-sizing:border-box;
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    background-color: bisque;
+    text-align:center;
+    padding: 25px;
+}
+
+.navbar{
+    background-color: blue
+}
+
+aside{
+    width:10%;
+    float:left;
+    padding:10px
+
+}
+
+section{
+    width:40%;
+    float:left;
+    padding:10%;
+}
+
+article{
+    border:2px solid;
+    width:40%;
+    float:left;
+    padding:10px;
+
+}
+
+footer{
+    display:block;
+    clear:both;
+    background-color: pink;
+    text-align: center;
+    padding: 25px;
+}
+
+@media screen and (max-width:600px) {
+    aside, section, article{
+    width: 100;
+
+    }
+}
